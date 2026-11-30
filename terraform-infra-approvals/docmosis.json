@@ -1,6 +1,7 @@
 {
   "resources": [
-    {"type": "azurerm_role_assignment"}
+    {"type": "azurerm_role_assignment"},
+    {"type": "azurerm_federated_identity_credential"}
   ],
   "module_calls": []
 }
