@@ -46,3 +46,5 @@ branches:
     allowed: true
   - name: DTSPO-36642
     allowed: true
+  - name: feat/disable-sonar-scan
+    allowed: true
