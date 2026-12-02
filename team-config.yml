@@ -13,8 +13,8 @@ amp:
   azure_ad_group: "DTS API Marketplace"
   namespace: "amp"
   slack:
-    contact_channel: "#api-marketplace-tech"
-    channel_id: "C09K1JUSYVA"
+    contact_channel: "#amp-ci-alerts"
+    channel_id: "C0CNHRC7N7K"
     build_notices_channel: "#amp-ci-alerts"
   tags:
     application: api-marketplace
