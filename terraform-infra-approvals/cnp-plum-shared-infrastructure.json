@@ -1,8 +1,7 @@
 {
   "resources": [
     {"type": "azurerm_role_assignment"},
-    {"type": "azurerm_servicebus_queue"},
-    {"type": "azurerm_private_endpoint"}
+    {"type": "azurerm_servicebus_queue"}
   ],
   "module_calls": [
     {"source": "git@github.com:hmcts/terraform-module-application-insights?ref=DTSPO-16829-prepare"},
