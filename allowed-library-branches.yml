@@ -44,6 +44,8 @@ branches:
     allowed: true
   - name: dtspo-29662-research-poc
     allowed: true
+  - name: dtspo-36181-add-more-github-apps
+    allowed: true
   - name: DTSPO-36642
     allowed: true
   - name: feat/parallel-test-track

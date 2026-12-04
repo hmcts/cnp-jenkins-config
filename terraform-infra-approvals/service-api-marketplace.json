@@ -3,6 +3,7 @@
     {"type": "azurerm_key_vault_access_policy"},
     {"type": "azurerm_key_vault_secret"},
     {"type": "random_password"},
+    {"type": "azurerm_application_insights_standard_web_test"},
     {"type": "azurerm_log_analytics_workspace"},
     {"type": "azurerm_log_analytics_workspace_table"},
     {"type": "azurerm_log_analytics_workspace_table_custom_log"},
