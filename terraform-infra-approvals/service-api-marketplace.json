@@ -5,11 +5,7 @@
     {"type": "random_password"},
     {"type": "azurerm_application_insights_standard_web_test"},
     {"type": "azurerm_log_analytics_workspace"},
-    {"type": "azurerm_log_analytics_workspace_table"},
-    {"type": "azurerm_log_analytics_workspace_table_custom_log"},
-    {"type": "azurerm_monitor_data_collection_rule"},
-    {"type": "azurerm_monitor_scheduled_query_rules_alert_v2"},
-    {"type": "azurerm_role_assignment"}
+    {"type": "azurerm_monitor_scheduled_query_rules_alert_v2"}
   ],
   "module_calls": [
     {"source": "git@github.com:hmcts/cnp-module-key-vault"},
