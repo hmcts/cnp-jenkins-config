@@ -45,6 +45,10 @@ repositories:
     deployment-enabled: true
   - repo: https://github.com/hmcts/camunda-bpm.git
     deployment-enabled: true
+  - repo: https://github.com/hmcts/caseman-api.git
+    deployment-enabled: false
+  - repo: https://github.com/hmcts/caseman-frontend.git
+    deployment-enabled: false
   - repo: https://github.com/hmcts/ccd-admin-web.git
     deployment-enabled: true
   - repo: https://github.com/hmcts/ccd-api-gateway.git

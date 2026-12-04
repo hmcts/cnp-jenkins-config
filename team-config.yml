@@ -18,6 +18,15 @@ amp:
     build_notices_channel: "#amp-ci-alerts"
   tags:
     application: api-marketplace
+caseman:
+  team: "CaseMan"
+  namespace: "caseman"
+  slack:
+    contact_channel: "#caseman-builds"
+    channel_id: "C0CP4JTR33L"
+    build_notices_channel: "#caseman-builds"
+  tags:
+    application: caseman
 cpo:
   team: "CDM"
   namespace: "cpo"
