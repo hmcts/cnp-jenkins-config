@@ -1100,3 +1100,12 @@ cft-listing:
     build_notices_channel: "#pvp-check-builds"
   tags:
     application: cft-listing
+tec:
+  team: "Traffic Enforcement Centre"
+  namespace: "tec"
+  azure_ad_group: "DTS TEC Modernisation"
+  slack:
+    contact_channel: "#tec-help"
+    build_notices_channel: "#tec-build"
+  tags:
+    application: "traffic-enforcement-centre"
