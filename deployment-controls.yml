@@ -771,3 +771,5 @@ repositories:
     deployment-enabled: true
   - repo: https://github.com/hmcts/labs-ciaranhmcts.git
     deployment-enabled: true
+  - repo: https://github.com/hmcts/labs-ciaranhmcts-nodejs.git
+    deployment-enabled: true
