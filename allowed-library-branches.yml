@@ -52,3 +52,4 @@ branches:
     allowed: true
   - name: added-the-ability-to-see-terraform-plans-on-other-envs
     allowed: true
+    date_deadline: "2026-12-31"
