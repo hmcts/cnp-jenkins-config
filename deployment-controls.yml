@@ -46,9 +46,9 @@ repositories:
   - repo: https://github.com/hmcts/camunda-bpm.git
     deployment-enabled: true
   - repo: https://github.com/hmcts/caseman-api.git
-    deployment-enabled: false
+    deployment-enabled: true
   - repo: https://github.com/hmcts/caseman-frontend.git
-    deployment-enabled: false
+    deployment-enabled: true
   - repo: https://github.com/hmcts/ccd-admin-web.git
     deployment-enabled: true
   - repo: https://github.com/hmcts/ccd-api-gateway.git
@@ -703,6 +703,8 @@ repositories:
     deployment-enabled: true
   - repo: https://github.com/hmcts/tax-tribunals-shared-infrastructure.git
     deployment-enabled: true
+  - repo: https://github.com/hmcts/tec-backend.git
+    deployment-enabled: true
   - repo: https://github.com/hmcts/tcoe-playwright-example.git
     deployment-enabled: true
   - repo: https://github.com/hmcts/telerik-poc-spa.git
@@ -769,5 +771,7 @@ repositories:
     deployment-enabled: true
   - repo: https://github.com/hmcts/transcribe-shared-infrastructure.git
     deployment-enabled: true
-  - repo: https://github.com/hmcts/labs-CiaranHmcts.git
+  - repo: https://github.com/hmcts/labs-ciaranhmcts.git
+    deployment-enabled: true
+  - repo: https://github.com/hmcts/labs-ciaranhmcts-nodejs.git
     deployment-enabled: true
