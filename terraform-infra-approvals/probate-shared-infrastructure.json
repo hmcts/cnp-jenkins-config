@@ -1,7 +1,8 @@
 {
   "resources": [
     {"type": "azurerm_storage_management_policy"},
-    {"type": "azurerm_storage_account_network_rules"}
+    {"type": "azurerm_storage_account_network_rules"},
+    {"type": "azurerm_monitor_scheduled_query_rules_alert_v2"}
   ],
   "module_calls": [
     {"source":  "git@github.com:hmcts/cnp-module-shutterpage?ref=CNP-585"},
