@@ -703,6 +703,8 @@ repositories:
     deployment-enabled: true
   - repo: https://github.com/hmcts/tax-tribunals-shared-infrastructure.git
     deployment-enabled: true
+  - repo: https://github.com/hmcts/tec-backend.git
+    deployment-enabled: true
   - repo: https://github.com/hmcts/tcoe-playwright-example.git
     deployment-enabled: true
   - repo: https://github.com/hmcts/telerik-poc-spa.git
