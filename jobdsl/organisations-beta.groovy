@@ -105,7 +105,8 @@ if (isSandbox()) {
             regex                          : 'cnp-plum-.*|cnp-rhubarb-.*|cnp-jenkins-library',
             branchesToInclude              : 'master PR*',
             jenkinsfilePath                : 'Jenkinsfile_pipeline_test',
-            credentialsId                  : 'hmcts-jenkins-cft',
+            // use pooled github app credential for this to take advantage of rate limit distribution for test pipelines, hmcts-jenkins-cft is not pooled
+            credentialsId                  : 'hmcts-jenkins-j-to-z',
             suppressDefaultJenkinsfile     : true,
             disableAgedRefsBranchStrategy  : true,
     ]
