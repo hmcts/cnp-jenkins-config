@@ -1,6 +1,6 @@
 node {
   checkout([$class: 'GitSCM',
-    branches: [[name: 'master']],
+    branches: [[name: 'dtspo-36181-sbox-test-cnp-with-pooled-cred']],
     userRemoteConfigs: [[
       url: 'https://github.com/hmcts/cnp-jenkins-config.git',
       credentialsId: 'hmcts-jenkins-cnp'
