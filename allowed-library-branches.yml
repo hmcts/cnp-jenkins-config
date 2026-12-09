@@ -5,13 +5,9 @@ branches:
     allowed: true
   - name: main
     allowed: true
-  - name: "2.9.0"
+  - name: "2.16.0"
     allowed: true
-  - name: "2.9.1"
-    allowed: true
-  - name: "2.14.0"
-    allowed: true
-    date_deadline: "2026-12-01"
+    date_deadline: "2026-12-09"
   - name: library-branch-controls
     allowed: true
   - name: cve-dashboard
