@@ -46,7 +46,7 @@ hmc:
     channel_id: "CG1QC1L66"
     build_notices_channel: "#ccd-master-builds"
   tags:
-    application: core-case-data
+    application: hmc
 jps:
   team: "CDM"
   namespace: "jps"
