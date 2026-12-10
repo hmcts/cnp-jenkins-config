@@ -98,6 +98,31 @@ pipelineJob('Archive Completed Builds') {
     }
 }
 
+if (!isSandbox()) {
+    pipelineJob('civil-service-pact-verification') {
+        parameters {
+            stringParam('PACT_URL', '', 'Versioned civil_citizen_ui pact URL from the HMCTS Pact Broker')
+            stringParam('PROVIDER_SHA', '', 'Full civil-service master commit requested by the broker')
+            stringParam('PROVIDER_BRANCH', 'master', 'Provider branch requested by the broker')
+        }
+        definition {
+            cpsScm {
+                scm {
+                    git {
+                        remote {
+                            github('hmcts/civil-service')
+                            credentials('hmcts-jenkins-a-to-c')
+                        }
+                        branch('master')
+                    }
+                }
+                scriptPath('Jenkinsfile_pact_verification')
+                lightweight(true)
+            }
+        }
+    }
+}
+
 if (isSandbox()) {
     Map pipelineTestOrg = [
             name                           : 'Pipeline_Test',
