@@ -29,7 +29,7 @@ if (isSandbox()) {
             branchesToInclude              : 'master PR*',
             jenkinsfilePath                : 'Jenkinsfile_pipeline_test',
             // use pooled github app credential for this to take advantage of rate limit distribution for test pipelines, hmcts-jenkins-cft is not pooled
-            credentialsId                  : 'hmcts-jenkins-j-to-z',
+            credentialsId                  : 'hmcts-jenkins-a-to-c',
             suppressDefaultJenkinsfile     : true,
             disableAgedRefsBranchStrategy  : true,
     ]
