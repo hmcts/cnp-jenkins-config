@@ -46,7 +46,7 @@ branches:
     allowed: true
   - name: feat/parallel-test-track
     allowed: true
-  - name: added-the-ability-to-see-terraform-plans-on-other-envs
+  - name: merge-queue-support
     allowed: true
     date_deadline: "2026-12-31"
   - name: fix/parallel-track-rebuild-runs-tests
