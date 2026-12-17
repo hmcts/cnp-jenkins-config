@@ -49,3 +49,5 @@ branches:
   - name: added-the-ability-to-see-terraform-plans-on-other-envs
     allowed: true
     date_deadline: "2026-12-31"
+  - name: fix/parallel-track-rebuild-runs-tests
+    allowed: true
