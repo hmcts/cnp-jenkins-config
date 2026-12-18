@@ -51,3 +51,5 @@ branches:
     date_deadline: "2026-12-31"
   - name: fix/parallel-track-rebuild-runs-tests
     allowed: true
+  - name: DTSPO-36526-ARM64-default-off
+    allowed: true
