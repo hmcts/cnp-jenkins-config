@@ -499,6 +499,12 @@ repositories:
     deployment-enabled: true
   - repo: https://github.com/hmcts/manageorg-performance.git
     deployment-enabled: true
+  - repo: https://github.com/hmcts/divsearch-case-api.git
+    deployment-enabled: true
+  - repo: https://github.com/hmcts/divsearch-frontend.git
+    deployment-enabled: true
+  - repo: https://github.com/hmcts/divsearch-shared-infrastructure.git
+    deployment-enabled: true
   - repo: https://github.com/hmcts/nfdiv-case-api.git
     deployment-enabled: true
   - repo: https://github.com/hmcts/nfdiv-ccd-case-migration.git
