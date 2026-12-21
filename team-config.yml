@@ -762,16 +762,6 @@ divsearch:
     build_notices_channel: "#no-fault-divorce-builds"
   tags:
     application: divsearch
-dasearch:
-  team: "No Fault Divorce"
-  namespace: "divsearch"
-  azure_ad_group: dcd_divorce
-  slack:
-    contact_channel: "#no-fault-divorce"
-    channel_id: "C01AHGUSA10"
-    build_notices_channel: "#no-fault-divorce-builds"
-  tags:
-    application: divsearch
 ccd-elastic-search:
   team: "CCD"
   namespace: "ccd"
